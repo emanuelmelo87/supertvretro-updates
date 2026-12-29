@@ -34,17 +34,17 @@ https://raw.githubusercontent.com/emanuelmelo87/supertvretro-updates/main/update
 
 ```json
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v1.9/SuperTVRetro-1.9.apk",
-  "sha256": "8a1075420986311de36551ae37f31a1c914986b5372af6eb5374c46815de25c0",
-  "notes": "Controle no iPhone que dá para sentir: botões maiores, clique a cada toque e brilho no botão apertado."
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v2.0/SuperTVRetro-2.0.apk",
+  "sha256": "8afde95f559ad0e824f5e8673004d149a2fbfca6e000d1a4d97037641c3ba3ed",
+  "notes": "Controle no celular com vibração de verdade no iPhone, direcional que segue o polegar e ajuste de posição e tamanho dos botões."
 }
 ```
 
 - `versionCode` — número inteiro, sempre maior que o da versão instalada
   (é ele que decide se há atualização; `versionName` é só o rótulo exibido).
-- `versionName` — texto da versão, ex.: `"1.9"`.
+- `versionName` — texto da versão, ex.: `"2.0"`.
 - `apkUrl` — URL **https** direta do APK (asset da Release).
 - `sha256` — SHA-256 do APK em hexadecimal minúsculo (64 caracteres). O app
   confere antes de instalar e cancela se divergir.
@@ -55,6 +55,16 @@ redirects), hash válido obrigatório, APK até 50 MB, e nada é instalado sem o
 usuário tocar em atualizar e depois em Instalar.
 
 ## Versões publicadas
+
+- **2.0** — pacote completo do controle no celular: vibração de verdade
+  no iPhone (interruptor nativo invisível sobre cada botão — tick único
+  do Taptic Engine, sem força ajustável, limite do iOS; no Android,
+  `navigator.vibrate`), direcional que segue o polegar (nasce sob o dedo
+  e recentra ao arrastar além da borda) e editor de layout
+  (**Ajustar controle**: arrastar direcional, A/B/X/Y, L, R e
+  Select/Start, tamanho e opacidade por grupo, salvo no celular, com
+  restaurar padrão). Ajustes **Vibração** e **Clique** separados.
+  Publicar: Release `v2.0` com o APK primeiro, `update.json` por último.
 
 - **1.9** — controle no iPhone que dá para sentir: botões/direcional
   maiores (ajuste grandes/normais), área de toque ampliada com

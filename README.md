@@ -34,17 +34,17 @@ https://raw.githubusercontent.com/emanuelmelo87/supertvretro-updates/main/update
 
 ```json
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v1.8/SuperTVRetro-1.8.apk",
-  "sha256": "57fb05cd1d3be7486dceac05acbaa963f4d264cdd04ba75c85abed7097c0dccc",
-  "notes": "Correção: jogo abre no motor nativo sem tela preta no Mi TV Stick."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v1.9/SuperTVRetro-1.9.apk",
+  "sha256": "8a1075420986311de36551ae37f31a1c914986b5372af6eb5374c46815de25c0",
+  "notes": "Controle no iPhone que dá para sentir: botões maiores, clique a cada toque e brilho no botão apertado."
 }
 ```
 
 - `versionCode` — número inteiro, sempre maior que o da versão instalada
   (é ele que decide se há atualização; `versionName` é só o rótulo exibido).
-- `versionName` — texto da versão, ex.: `"1.8"`.
+- `versionName` — texto da versão, ex.: `"1.9"`.
 - `apkUrl` — URL **https** direta do APK (asset da Release).
 - `sha256` — SHA-256 do APK em hexadecimal minúsculo (64 caracteres). O app
   confere antes de instalar e cancela se divergir.
@@ -55,6 +55,14 @@ redirects), hash válido obrigatório, APK até 50 MB, e nada é instalado sem o
 usuário tocar em atualizar e depois em Instalar.
 
 ## Versões publicadas
+
+- **1.9** — controle no iPhone que dá para sentir: botões/direcional
+  maiores (ajuste grandes/normais), área de toque ampliada com
+  centro-mais-perto nos A/B/X/Y, botão apertado com anel/brilho, seta
+  ativa acesa, clique sonoro por botão (desligável, salvo no celular;
+  vibração onde o navegador permite — no iPhone o Safari não libera),
+  tela sem apagar e reconexão automática. Publicar: Release `v1.9`
+  com o APK primeiro, `update.json` por último.
 
 - **1.8** — correção do motor nativo no Mi TV Stick: PPU em thread
   separada desligado (suspeito de travar o primeiro quadro no ARM32 e

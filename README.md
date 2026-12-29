@@ -34,11 +34,11 @@ https://raw.githubusercontent.com/emanuelmelo87/supertvretro-updates/main/update
 
 ```json
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v1.6/SuperTVRetro-1.6.apk",
-  "sha256": "298b06e3953ce2599ede5bc997d736532f69a8e994d3e8a2181efdb23ff4f4f8",
-  "notes": "Atualização automática dentro do app e 720p60 sozinho durante o jogo, sem ajuste manual."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v1.7/SuperTVRetro-1.7.apk",
+  "sha256": "551507a4b53c804977380725367ac22101ef3d6d71bc91ac46cc8ed472443ff6",
+  "notes": "Motor nativo novo: jogo liso no Mi TV Stick, sem travar e sem som picotando."
 }
 ```
 
@@ -56,6 +56,10 @@ usuário tocar em atualizar e depois em Instalar.
 
 ## Versões publicadas
 
+- **1.7** — motor nativo Snes9x 2010 embutido (armeabi-v7a e arm64-v8a),
+  padrão para sustentar 60 FPS no Mi TV Stick; motor do navegador virou
+  reserva. Publicar: Release `v1.7` com o APK primeiro, `update.json` por
+  último — o app baixa direto ao abrir, sem Downloader.
 - **1.6** — atualização automática dentro do app; 720p60 automático durante
   o jogo; modo Desempenho para o Mi TV Stick; catálogo de jogos homebrew
   gratuitos; colar link do jogo e baixar direto; controle estilo SNES no

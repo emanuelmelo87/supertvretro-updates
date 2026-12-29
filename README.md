@@ -34,17 +34,17 @@ https://raw.githubusercontent.com/emanuelmelo87/supertvretro-updates/main/update
 
 ```json
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v2.0/SuperTVRetro-2.0.apk",
-  "sha256": "8afde95f559ad0e824f5e8673004d149a2fbfca6e000d1a4d97037641c3ba3ed",
-  "notes": "Controle no celular com vibração de verdade no iPhone, direcional que segue o polegar e ajuste de posição e tamanho dos botões."
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v2.1/SuperTVRetro-2.1.apk",
+  "sha256": "5f210ffd8ee2aed71b6101fea21036fc9005ec4ee8272bd731ad9fc62efb5aa3",
+  "notes": "Blindagem contra sair para a tela inicial no meio do jogo: progresso salvo sozinho, continuar de onde parou e registro da última saída em Desempenho."
 }
 ```
 
 - `versionCode` — número inteiro, sempre maior que o da versão instalada
   (é ele que decide se há atualização; `versionName` é só o rótulo exibido).
-- `versionName` — texto da versão, ex.: `"2.0"`.
+- `versionName` — texto da versão, ex.: `"2.1"`.
 - `apkUrl` — URL **https** direta do APK (asset da Release).
 - `sha256` — SHA-256 do APK em hexadecimal minúsculo (64 caracteres). O app
   confere antes de instalar e cancela se divergir.
@@ -55,6 +55,17 @@ redirects), hash válido obrigatório, APK até 50 MB, e nada é instalado sem o
 usuário tocar em atualizar e depois em Instalar.
 
 ## Versões publicadas
+
+- **2.1** — blindagem contra sair para a tela inicial no meio do jogo
+  (todos os jogos, intermitente): progresso salvo sozinho (SRAM 30 s,
+  ponto automático 60 s, ao pausar/menu e em memória baixa), oferta de
+  **continuar de onde parou** após fechamento inesperado, registro da
+  **última saída** em ⚙ Desempenho (horário/jogo/motor/tempo/motivo),
+  tela ligada durante o jogo, `configChanges` amplos (modo de
+  exibição/HDMI não recriam a Activity), `largeHeap`, processo do
+  WebView que morre não derruba mais o app, e correções de corrida
+  entre threads ao salvar/descarregar o núcleo. Publicar: Release
+  `v2.1` com o APK primeiro, `update.json` por último.
 
 - **2.0** — pacote completo do controle no celular: vibração de verdade
   no iPhone (interruptor nativo invisível sobre cada botão — tick único

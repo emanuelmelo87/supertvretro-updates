@@ -34,17 +34,17 @@ https://raw.githubusercontent.com/emanuelmelo87/supertvretro-updates/main/update
 
 ```json
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v1.7/SuperTVRetro-1.7.apk",
-  "sha256": "551507a4b53c804977380725367ac22101ef3d6d71bc91ac46cc8ed472443ff6",
-  "notes": "Motor nativo novo: jogo liso no Mi TV Stick, sem travar e sem som picotando."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apkUrl": "https://github.com/emanuelmelo87/supertvretro-updates/releases/download/v1.8/SuperTVRetro-1.8.apk",
+  "sha256": "57fb05cd1d3be7486dceac05acbaa963f4d264cdd04ba75c85abed7097c0dccc",
+  "notes": "Correção: jogo abre no motor nativo sem tela preta no Mi TV Stick."
 }
 ```
 
 - `versionCode` — número inteiro, sempre maior que o da versão instalada
   (é ele que decide se há atualização; `versionName` é só o rótulo exibido).
-- `versionName` — texto da versão, ex.: `"1.7"`.
+- `versionName` — texto da versão, ex.: `"1.8"`.
 - `apkUrl` — URL **https** direta do APK (asset da Release).
 - `sha256` — SHA-256 do APK em hexadecimal minúsculo (64 caracteres). O app
   confere antes de instalar e cancela se divergir.
@@ -55,6 +55,13 @@ redirects), hash válido obrigatório, APK até 50 MB, e nada é instalado sem o
 usuário tocar em atualizar e depois em Instalar.
 
 ## Versões publicadas
+
+- **1.8** — correção do motor nativo no Mi TV Stick: PPU em thread
+  separada desligado (suspeito de travar o primeiro quadro no ARM32 e
+  deixar tela preta), espera correta ao abrir o jogo, aviso na tela se
+  nenhuma imagem aparecer em 6 s, configuração EGL explícita e áudio
+  protegido. Publicar: Release `v1.8` com o APK primeiro, `update.json`
+  por último.
 
 - **1.7** — motor nativo Snes9x 2010 embutido (armeabi-v7a e arm64-v8a),
   padrão para sustentar 60 FPS no Mi TV Stick; motor do navegador virou
